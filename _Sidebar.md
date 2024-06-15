@@ -1,1 +1,1 @@
-Sidebar
+- [Choose an image](choose_image.md)
