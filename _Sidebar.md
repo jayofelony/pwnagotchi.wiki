@@ -1,1 +1,1 @@
-- [Choose an image](choose_image.md)
+- [Choose an image](Choose-the-right-image.md)
