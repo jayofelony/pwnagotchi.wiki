@@ -1,1 +1,2 @@
+- [Supported boards](Raspberry-Pi.md)
 - [Choose an image](Choose-the-right-image.md)
