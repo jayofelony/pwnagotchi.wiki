@@ -1,1 +1,1 @@
-How to choose which image to install!
+# How to choose which image to install!
