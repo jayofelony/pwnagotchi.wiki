@@ -22,3 +22,5 @@ After you have selected your image file, you can click `Choose storage`, select 
 It will now ask if you wish to `Edit settings` or otherwise. If you click `Edit settings`, you can create a custom username and password. Default is `pi/raspberry`. Under the settings tab you can enable SSH, which already enabled by default in the image, so no need to enable this anymore. Settings in the `Options` menu can be left as is. Click OK when done, and it will ask if you are sure you wish to flash this software.
 
 ![rpi-imager4.png](rpi-imager4.png)
+
+**_Next up is: [Configuration](https://github.com/jayofelony/pwnagotchi/wiki/Configuration)_**
