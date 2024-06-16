@@ -4,7 +4,7 @@ In order to make the first connection to your Pwnagotchi we need to prepare your
 You now have an SD card with Pwnagotchi flashed onto it, put the SD card in the appropriate slot of your Raspberry Pi. If you have a Pi0W or Pi02W connect the micro USB side to the port closest to your HDMI port, and insert the USB-A side into your computer.
 The Pi3 will require a USB-A to USB-A data cable. If you have a Pi4 or Pi5 you can use the USB-C port to connect to your computer.
 
-Alternatively if you use a Pi4/5 you can connect it with an ethernet cable to your internet modem or router and skip the next part.
+Alternatively if you use a Pi4/5 you can connect it with an ethernet cable to your internet modem or router and skip to [#Connecting](#connecting).
 ## Windows
 
 ## Linux
