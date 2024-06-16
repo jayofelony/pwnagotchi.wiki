@@ -8,4 +8,5 @@ These can also run 32-bit software, but it is advised to use 64-bit software to 
 
 # Flashing your image file
 ![rpi-imager1.png](rpi-imager1.png)
+
 I advise to use RPi Imager as your flashing software. This software will also allow to create a custom user for your Pwnagotchi.
