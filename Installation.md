@@ -16,5 +16,6 @@ I advise to use RPi Imager as your flashing software. This software will also al
 
 After you have selected your image file, you can click `Choose storage`, select the SD card you wish to install the Pwnagotchi software on.
 ![rpi-imager3.png](rpi-imager3.png)
+
 It will now ask if you wish to `Edit settings` or otherwise. If you click `Edit settings`, you can create a custom username and password. Default is `pi/raspberry`.
 ![rpi-imager4.png](rpi-imager4.png)
