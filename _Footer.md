@@ -1,0 +1,1 @@
+Written by Jayofelony. All rights reserved.
