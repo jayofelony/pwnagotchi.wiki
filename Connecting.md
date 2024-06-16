@@ -6,7 +6,10 @@ The Pwnagotchi supports OTG, to connect your RPi to your computer with a data US
 
 ## MacOS
 
-# Connect to your Pwnagotchi with SSH
-This is the preferred method for me to connect as it will also stimulate me to learn how to use Linux commands and Linux OS in general. I hope you will also.
+
+# SSH or Putty
+I prefer SSH to connect as it will also stimulate me to learn how to use Linux commands and Linux OS in general. I hope you will also.
+## Connect to your Pwnagotchi with SSH
+
 
 **_Next up is: [Configuring your Pwnagotchi](https://github.com/jayofelony/pwnagotchi/wiki/Configuration)_**
