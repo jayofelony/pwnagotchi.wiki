@@ -11,4 +11,4 @@ These can also run 32-bit software, but it is advised to use 64-bit software to 
 
 *Click image to download the software*
 
-I advise to use RPi Imager as your flashing software. This software will also allow to create a custom user for your Pwnagotchi.
+I advise to use RPi Imager as your flashing software. This software will also allow to create a custom user for your Pwnagotchi. Now you can click on `Choose OS`, and scroll to down and click `Use custom`. Now select your downloaded image file.
