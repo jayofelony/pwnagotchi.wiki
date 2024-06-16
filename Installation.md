@@ -7,6 +7,6 @@ The Raspberry Pi 02W, 3, 4 and the 5 are multi-core boards, they are all 64-bit 
 These can also run 32-bit software, but it is advised to use 64-bit software to make full use of the hardware.
 
 # Flashing your image file
-![rpi-imager1.png](rpi-imager1.png)
+[rpi-imager1.png](rpi-imager1.png)
 
 I advise to use RPi Imager as your flashing software. This software will also allow to create a custom user for your Pwnagotchi.
