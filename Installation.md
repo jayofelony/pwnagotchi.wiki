@@ -12,7 +12,8 @@ Make sure you download the [latest](https://github.com/jayofelony/pwnagotchi/rel
 
 *Click image to download the software*
 
-I advise to use RPi Imager as your flashing software. This software will also allow you to create a custom user for your Pwnagotchi. Now you can click on `Choose OS`, and scroll to down and click `Use custom`. Now select your downloaded image file.
+I advise to use RPi Imager as your flashing software. This software will also allow you to create a custom user for your Pwnagotchi. 
+Now you can click on `Choose OS`, and scroll to down and click `Use custom`. Now select your downloaded image file.
 
 ![rpi-imager2.png](rpi-imager2.png)
 
@@ -20,7 +21,9 @@ After you have selected your image file, you can click `Choose storage`, select 
 
 ![rpi-imager3.png](rpi-imager3.png)
 
-It will now ask if you wish to `Edit settings` or otherwise. If you click `Edit settings`, you can create a custom username and password. Default is `pi/raspberry`. Under the settings tab you can enable SSH, which already enabled by default in the image, so no need to enable this anymore. Settings in the `Options` menu can be left as is. Click OK when done, and it will ask if you are sure you wish to flash this software.
+It will now ask if you wish to `Edit settings` or otherwise. If you click `Edit settings`, you can create a custom username and password. 
+Default is `pi/raspberry`. Under the settings tab you can enable SSH, which already enabled by default in the image, so no need to enable this anymore. 
+Settings in the `Options` menu can be left as is. Click OK when done, and it will ask if you are sure you wish to flash this software.
 
 ![rpi-imager4.png](rpi-imager4.png)
 
