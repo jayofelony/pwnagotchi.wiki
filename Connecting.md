@@ -24,4 +24,4 @@ I prefer SSH to connect as it will also stimulate me to learn how to use Linux c
 ## MacOS
 
 
-**_Next up is: [Configuring your Pwnagotchi](https://github.com/jayofelony/pwnagotchi/wiki/Configuration)_**
+**_Next up: [Configuring your Pwnagotchi](https://github.com/jayofelony/pwnagotchi/wiki/Configuration)_**
