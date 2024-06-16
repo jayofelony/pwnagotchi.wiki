@@ -13,7 +13,7 @@ Make sure you download the [latest](https://github.com/jayofelony/pwnagotchi/rel
 *Click image to download the software*
 
 I advise to use RPi Imager as your flashing software. This software will also allow you to create a custom user for your Pwnagotchi. 
-Now you can click on `Choose OS`, and scroll to down and click `Use custom`. Now select your downloaded image file.
+Now you can click on `Choose OS`, and scroll down and click `Use custom`. Now select your downloaded image file.
 
 ![rpi-imager2.png](rpi-imager2.png)
 
