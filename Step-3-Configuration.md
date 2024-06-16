@@ -1,7 +1,7 @@
 # Configuring your Pwnagotchi
 Pwnagotchi works on a default configuration, which you can customize to your liking. The default configuration file can be found at `/etc/pwnagotchi/defaults.toml`. 
 As mentioned you can customize your Pwnagotchi with a custom config file. 
-You can do this easily when you have an [SSH connection](https://github.com/jayofelony/pwnagotchi/wiki/Connecting) made.
+You can do this easily when you have an [SSH connection](https://github.com/jayofelony/pwnagotchi/wiki/Step-2-Connecting) made.
 
 ## New user-friendly wizard
 While you are connected through SSH you can run the wizard:
@@ -24,4 +24,4 @@ Make any adjustments as you see fit.
 - `CTRL + S` will save the file
 - `CTRL + X` will close the file, if any changes have been made and not yet saved it will ask you if you want to save the changes.
 
-**_Previous: [Installation](https://github.com/jayofelony/pwnagotchi/wiki/Connecting) Next up: TBD_**
+**_Previous: [Installation](https://github.com/jayofelony/pwnagotchi/wiki/Step-2-Connecting) Next up: TBD_**

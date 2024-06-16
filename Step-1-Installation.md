@@ -27,4 +27,4 @@ Settings in the `Options` menu can be left as is. Click OK when done, and it wil
 
 ![rpi-imager4.png](rpi-imager4.png)
 
-**_Previous: [Home](https://github.com/jayofelony/pwnagotchi/wiki/) Next up: [Connect to your Pwnagotchi](https://github.com/jayofelony/pwnagotchi/wiki/Connecting)_**
+**_Previous: [Home](https://github.com/jayofelony/pwnagotchi/wiki/) Next up: [Connect to your Pwnagotchi](https://github.com/jayofelony/pwnagotchi/wiki/Step-2-Connecting)_**

@@ -7,4 +7,4 @@ Raspberry Pi (/paɪ/) is a series of small single-board computers (SBCs) develop
 # Sponsor
 If you like this project please consider [sponsoring](https://github.com/sponsors/jayofelony).
 
-**_Next up: [Installation](https://github.com/jayofelony/pwnagotchi/wiki/Installation)_**
+**_Next up: [Installation](https://github.com/jayofelony/pwnagotchi/wiki/Step-1-Installation)_**
