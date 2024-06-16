@@ -1,2 +1,0 @@
-- [Supported boards](Raspberry-Pi.md)
-- [Choose an image](Installation)
