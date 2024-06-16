@@ -1,7 +1,8 @@
 # Preparation
-In order to make the first connection to your Pwnagotchi we need to prepare your pc/laptop to know how to locate your Pwnagotchi. It supports OTG, which requires a data USB cable.
+In order to make the first connection to your Pwnagotchi we need to prepare your computer to know how to locate your Pwnagotchi. It supports OTG, which requires a data USB cable.
 
-You now have an SD card with Pwnagotchi flashed onto it, put the SD card in the appropriate slot of your Raspberry Pi. If you have a Pi0W or Pi02W connect the micro USB side to the port closest to your HDMI port, and insert the USB-A side into your pc/laptop.
+You now have an SD card with Pwnagotchi flashed onto it, put the SD card in the appropriate slot of your Raspberry Pi. If you have a Pi0W or Pi02W connect the micro USB side to the port closest to your HDMI port, and insert the USB-A side into your computer.
+If you have a Pi4 or Pi5 you can use the USB-C port to connect to your computer.
 ## Windows
 
 ## Linux
