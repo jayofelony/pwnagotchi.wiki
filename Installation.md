@@ -23,4 +23,4 @@ It will now ask if you wish to `Edit settings` or otherwise. If you click `Edit 
 
 ![rpi-imager4.png](rpi-imager4.png)
 
-**_Next up is: [Configuration](https://github.com/jayofelony/pwnagotchi/wiki/Configuration)_**
+**_Next up is: [Connect to your Pwnagotchi](https://github.com/jayofelony/pwnagotchi/wiki/Connecting)_**
