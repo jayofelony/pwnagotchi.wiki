@@ -1,4 +1,4 @@
-# Connecting your Pwnagotchi over USB
+# Preperation
 The Pwnagotchi supports OTG, to connect your RPi to your computer with a data USB cable. And yes, it also supports Bluetooth tethering which will be covered in a later stage.
 ## Windows
 
