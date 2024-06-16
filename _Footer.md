@@ -1,1 +1,1 @@
-Written by Jayofelony. All rights reserved.
+Written by [Jayofelony](https://github.com/jayofelony/). All rights reserved.
