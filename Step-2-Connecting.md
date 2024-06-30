@@ -10,7 +10,7 @@ Alternatively if you use a Pi4/5 you can connect it with an ethernet cable to yo
 
 ## Windows
 ### RNDIS driver
-Download and unpack the following [driver](https://modclouddownloadprod.blob.core.windows.net/shared/mod-rndis-driver-windows.zip).
+Download and unpack the following [driver](mod-rndis-driver-windows.zip).
 In your `Device Manager` look for the following connection (COMx) with your RPi connected:
 
 ![image](windows_rndis1.png)
