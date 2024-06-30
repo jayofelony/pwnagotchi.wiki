@@ -9,6 +9,31 @@ The Pi3 will require a USB-A to USB-A data cable. If you have a Pi4 or Pi5 you c
 Alternatively if you use a Pi4/5 you can connect it with an ethernet cable to your internet modem or router and skip to [#Connecting](#connecting).
 
 ## Windows
+### RNDIS driver
+Download and unpack the following [driver](https://modclouddownloadprod.blob.core.windows.net/shared/mod-rndis-driver-windows.zip).
+In your `Device Manager` look for the following connection (COMx) with your RPi connected:
+
+![image](https://github.com/jayofelony/pwnagotchi/assets/50277312/e60e92ae-0e95-4694-b8fc-061f6b764b85)
+
+It may also be identified as an unknown USB device or something similar. When you disconnect the RPi the device should also disappear from the list, it is just a double check for the right connection. Now that you have the correct connection, right click it and select `Update driver` and select `Browse computer` and go to folder containing the driver you downloaded in the beginning. It should be recognized as follows:
+
+![image](https://github.com/jayofelony/pwnagotchi/assets/50277312/c92fd9ab-afaf-4af0-9fac-44e246327052)
+
+### Internet sharing
+
+Download the following [script](https://github.com/jayofelony/pwnagotchi/blob/master/scripts/win_connection_share.ps1). 
+
+_Click 'Download raw file', and accept any security risks_
+
+Now you should open PowerShell or cmd.exe as `Administrator`. And run the following commands.
+
+```
+cd ~\Downloads
+Set-ExecutionPolicy -ExecutionPolicy Unrestricted
+.\win_connection_share.ps1 -EnableInternetConnectionSharing
+```
+
+Answer the questions, and when it is done it may require a reboot.
 
 ## Linux
 ![connecting-1.png](connecting-1.png)
@@ -27,7 +52,7 @@ You should know that the connection might fail/disconnect a couple of times befo
 Every time you (re)connect your USB cable to the computer it will get a new device name.
 
 ## MacOS
-
+To be added later, as I have no Mac.
 
 # Connecting
 I prefer SSH to connect as it will also stimulate me to learn how to use Linux commands and Linux OS in general. I hope you will also.
