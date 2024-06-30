@@ -23,7 +23,7 @@ It may also be identified as an unknown USB device or something similar. When yo
 
 Download the following [script](https://github.com/jayofelony/pwnagotchi/blob/master/scripts/win_connection_share.ps1). 
 
-_Click 'Download raw file', and accept any security risks_
+_Click `Download raw file`, and accept any security risks_
 
 Now you should open PowerShell or cmd.exe as `Administrator`. And run the following commands.
 
