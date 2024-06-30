@@ -13,11 +13,11 @@ Alternatively if you use a Pi4/5 you can connect it with an ethernet cable to yo
 Download and unpack the following [driver](https://modclouddownloadprod.blob.core.windows.net/shared/mod-rndis-driver-windows.zip).
 In your `Device Manager` look for the following connection (COMx) with your RPi connected:
 
-![image](https://github.com/jayofelony/pwnagotchi/assets/50277312/e60e92ae-0e95-4694-b8fc-061f6b764b85)
+![image](windows_rndis1.png)
 
 It may also be identified as an unknown USB device or something similar. When you disconnect the RPi the device should also disappear from the list, it is just a double check for the right connection. Now that you have the correct connection, right click it and select `Update driver` and select `Browse computer` and go to folder containing the driver you downloaded in the beginning. It should be recognized as follows:
 
-![image](https://github.com/jayofelony/pwnagotchi/assets/50277312/c92fd9ab-afaf-4af0-9fac-44e246327052)
+![image](windows_rndis2.png)
 
 ### Internet sharing
 
