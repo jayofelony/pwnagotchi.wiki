@@ -25,7 +25,7 @@ Download the following [script](https://github.com/jayofelony/pwnagotchi/blob/ma
 
 _Click `Download raw file`, and accept any security risks_
 
-Now you should open PowerShell or cmd.exe as `Administrator`. And run the following commands.
+Now you should open PowerShell as `Administrator`. And run the following commands.
 
 ```
 cd ~\Downloads
