@@ -10,7 +10,13 @@ Alternatively if you use a Pi4/5 you can connect it with an ethernet cable to yo
 
 ## Windows
 ### RNDIS driver
-Download and unpack the following [driver](mod-rndis-driver-windows.zip).
+Download and unpack/zip the following [driver](mod-rndis-driver-windows.zip).
+
+Look for the 'Setup Information' file right click and press 'Install'
+
+
+Alternatively, 
+
 In your `Device Manager` look for the following connection (COMx) with your RPi connected:
 
 ![image](windows_rndis1.png)
@@ -20,6 +26,17 @@ It may also be identified as an unknown USB device or something similar. When yo
 ![image](windows_rndis2.png)
 
 ### Internet sharing
+
+Open Control Panel > Network and Internet > View network status and tasks > Change Adapter Settings.
+
+Right click the device with the sub-title 'USB Ethernet/RNDIS Gadget ##' > Properties > Double click 'TCP/IPv4' and configure like below
+
+![image](https://github.com/user-attachments/assets/f87132c4-bc55-4a92-866c-2681f192ba87)
+
+Press OK and close the remaining menus.
+
+
+Alternatively,
 
 Download the following [script](https://github.com/jayofelony/pwnagotchi/blob/master/scripts/win_connection_share.ps1). 
 
