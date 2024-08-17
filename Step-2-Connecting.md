@@ -25,16 +25,19 @@ It may also be identified as an unknown USB device or something similar. When yo
 
 ![image](windows_rndis2.png)
 
-### Internet sharing
+### Assigning interface IP and Internet sharing
 
-Open Control Panel > Network and Internet > View network status and tasks > Change Adapter Settings.
+[1] Open Control Panel > Network and Internet > View network status and tasks > Change Adapter Settings.
 
-Right click the device with the sub-title 'USB Ethernet/RNDIS Gadget ##' > Properties > Double click 'TCP/IPv4' and configure like below
+Right click the device with the sub-title 'USB Ethernet/RNDIS Gadget ##' [2] > Properties > Double click 'TCP/IPv4' and configure like below
 
 ![image](https://github.com/user-attachments/assets/f87132c4-bc55-4a92-866c-2681f192ba87)
 
 Press OK and close the remaining menus.
 
+To share internet to Pwnagotchi, open the control panel menu as above [1]. Select your main internet adapter (Wifi/Ethernet) right click, properties. Open the sharing tab at the top of the menu, enable the top tick button and select the new Ethernet adapter that Pwnagotchi is using [2].
+
+Press OK and close the remaining menus.
 
 Alternatively,
 
