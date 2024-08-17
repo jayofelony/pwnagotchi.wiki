@@ -35,7 +35,7 @@ Right click the device with the sub-title 'USB Ethernet/RNDIS Gadget ##' [2] > P
 
 Press OK and close the remaining menus.
 
-To share internet to Pwnagotchi, open the control panel menu as above [1]. Select your main internet adapter (Wifi/Ethernet) right click, properties. Open the sharing tab at the top of the menu, enable the top tick button and select the new Ethernet adapter that Pwnagotchi is using [2].
+To share internet to Pwnagotchi, open the control panel menu as above [[1](https://github.com/jayofelony/pwnagotchi/wiki/Step-2-Connecting#:~:text=%5B1%5D%20Open%20Control%20Panel%20%3E%20Network%20and%20Internet%20%3E%20View%20network%20status%20and%20tasks%20%3E%20Change%20Adapter%20Settings.)]. Select your main internet adapter (Wifi/Ethernet) right click, properties. Open the sharing tab at the top of the menu, enable the top tick button and select the new Ethernet adapter that Pwnagotchi is using [[2](https://github.com/jayofelony/pwnagotchi/wiki/Step-2-Connecting#:~:text=%27USB%20Ethernet/RNDIS%20Gadget%20%23%23%27)].
 
 Press OK and close the remaining menus.
 
