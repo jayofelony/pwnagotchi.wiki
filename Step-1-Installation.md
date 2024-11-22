@@ -21,7 +21,7 @@ After you have selected your image file, you can click `Choose storage`, select 
 
 ![rpi-imager3.png](rpi-imager3.png)
 
-It will now ask if you wish to `Edit settings` or otherwise. You should select `No`. We do not want to use any custom settings, as they have already been correctly set in the image file. If you have set custom settings before, click `No, clear settings`.
+It will now ask if you wish to `EDIT SETTINGS` or otherwise. You should select `NO`. We do not want to use any custom settings, as they have already been correctly set in the image file. If you have set custom settings before, click `NO, CLEAR SETTINGS`.
 
 ![rpi-imager4.png](rpi-imager4.png)
 
