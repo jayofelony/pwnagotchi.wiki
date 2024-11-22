@@ -23,6 +23,4 @@ After you have selected your image file, you can click `Choose storage`, select 
 
 It will now ask if you wish to `EDIT SETTINGS` or otherwise. You should select `NO`. We do not want to use any custom settings, as they have already been correctly set in the image file. If you have set custom settings before, click `NO, CLEAR SETTINGS`.
 
-![rpi-imager4.png](rpi-imager4.png)
-
 **_Previous: [Home](https://github.com/jayofelony/pwnagotchi/wiki/) Next up: [Connect to your Pwnagotchi](https://github.com/jayofelony/pwnagotchi/wiki/Step-2-Connecting)_**
