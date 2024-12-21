@@ -22,5 +22,13 @@ mac = "" # your phone's MAC address
 ip = "" # 192.168.44.2-254 for android, 172.20.10.2-254 for ios
 ```
 
+# PiSugarX
+Be sure to read their [documentation](https://github.com/PiSugar/PiSugar/wiki) before you start.
+
+To begin setting up the PiSugar plugin, install the PiSugar Power Manager Server:
+```bash
+wget https://cdn.pisugar.com/release/pisugar-power-manager.sh
+bash pisugar-power-manager.sh -c release
+```
 
 **_Previous: [Configuration](https://github.com/jayofelony/pwnagotchi/wiki/Step-3-Configuration)_**
