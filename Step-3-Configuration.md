@@ -24,4 +24,4 @@ Make any adjustments as you see fit.
 - `CTRL + S` will save the file
 - `CTRL + X` will close the file, if any changes have been made and not yet saved it will ask you if you want to save the changes.
 
-**_Previous: [Installation](https://github.com/jayofelony/pwnagotchi/wiki/Step-2-Connecting) Next up: TBD_**
+**_Previous: [Installation](https://github.com/jayofelony/pwnagotchi/wiki/Step-2-Connecting) Next up: [Customization](https://github.com/jayofelony/pwnagotchi/wiki/Step-4-Customization)_**

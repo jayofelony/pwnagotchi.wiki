@@ -13,6 +13,8 @@ Because you may have missed them on the side
 
 [Step 3 Configuration](https://github.com/jayofelony/pwnagotchi/wiki/Step-3-Configuration)
 
+[Step 4 Customization](https://github.com/jayofelony/pwnagotchi/wiki/Step-4-Customization)
+
 
 # Sponsor
 If you like this project please consider [sponsoring](https://github.com/sponsors/jayofelony).
