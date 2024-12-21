@@ -14,4 +14,13 @@ trust <Your phone's MAC address>
 Now you can enter the details into the configuration file `config.toml` under the `main.plugins.bt-tether` section. And enable the plugin by setting `enabled = true`.
 Either reboot the Pwnagotchi or restart the service using `pwnkill`.
 
+```toml
+[main.plugins.bt-tether]
+enabled = true
+phone = "" # android or ios
+mac = "" # your phone's MAC address
+ip = "" # 192.168.44.2-254 for android, 172.20.10.2-254 for ios
+```
+
+
 **_Previous: [Configuration](https://github.com/jayofelony/pwnagotchi/wiki/Step-3-Configuration)_**
