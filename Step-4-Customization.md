@@ -15,11 +15,10 @@ Now you can enter the details into the configuration file `config.toml` under th
 Either reboot the Pwnagotchi or restart the service using `pwnkill`.
 
 ```toml
-[main.plugins.bt-tether]
-enabled = true
-phone = "" # android or ios
-mac = "" # your phone's MAC address
-ip = "" # 192.168.44.2-254 for android, 172.20.10.2-254 for ios
+main.plugins.bt-tether.enabled = true
+main.plugins.bt-tether.phone = "" # android or ios
+main.plugins.bt-tether.mac = "" # your phone's MAC address
+main.plugins.bt-tether.ip = "" # 192.168.44.2-254 for android, 172.20.10.2-254 for ios
 ```
 
 # PiSugarX
