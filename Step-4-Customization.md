@@ -21,6 +21,18 @@ main.plugins.bt-tether.mac = "" # your phone's MAC address
 main.plugins.bt-tether.ip = "" # 192.168.44.2-254 for android, 172.20.10.2-254 for ios
 ```
 
+If your BT doesnt go to the IP you specified in the bt-tether config settings:
+
+`sudo nmcli connection modify` press TAB choose your phones name then continue and enter `ipv4.addresses 192.168.44.44` or the ios IP
+
+It would look like this:
+
+```
+sudo nmcli connection modify <phone name> ipv4.addresses <ip>
+sudo nmcli connection reload && sudo systemctl restart NetworkManager
+```
+
+
 # PiSugarX
 Be sure to read their [documentation](https://github.com/PiSugar/PiSugar/wiki) before you start.
 
