@@ -31,7 +31,8 @@ It would look like this:
 
 ```
 sudo nmcli connection modify <phone name> ipv4.addresses <ip>
-sudo nmcli connection reload && sudo systemctl restart NetworkManager
+sudo nmcli connection reload
+sudo nmcli connection up <phone name>
 ```
 
 
