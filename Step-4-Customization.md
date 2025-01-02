@@ -21,7 +21,7 @@ main.plugins.bt-tether.mac = "" # your phone's MAC address
 main.plugins.bt-tether.ip = "" # 192.168.44.2-254 for android, 172.20.10.2-254 for ios
 ```
 
-### Pwnagotchi v2.9.3 - v2.9.3-2:
+### Pre Pwnagotchi v2.9.4:
 
 If your BT doesn't go to the IP you specified in the bt-tether config settings:
 
