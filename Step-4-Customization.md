@@ -38,12 +38,8 @@ sudo nmcli connection up <phone name>
 
 
 # PiSugarX
-Be sure to read their [documentation](https://github.com/PiSugar/PiSugar/wiki) before you start.
+Be sure to read their [documentation](https://github.com/PiSugar/PiSugar/wiki) before you start, so you know the basics about PiSugar.
 
-To begin setting up the PiSugar plugin, install the PiSugar Power Manager Server:
-```bash
-wget https://cdn.pisugar.com/release/pisugar-power-manager.sh
-bash pisugar-power-manager.sh -c release
-```
+Power Manager is no longer needed to make the plugin work, you can optionally install it to manage your battery.
 
 **_Previous: [Configuration](https://github.com/jayofelony/pwnagotchi/wiki/Step-3-Configuration)_**
