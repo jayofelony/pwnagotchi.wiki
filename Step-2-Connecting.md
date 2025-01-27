@@ -81,13 +81,13 @@ Default credentials are: `pi/raspberry`
 
 ## Windows
 - Open cmd.exe or a PowerShell session.
-- type `ssh <username>@10.0.0.2`, `<username>` should be changed for either default username or the username you set in RPi Imager
+- type `ssh pi@10.0.0.2`
 - Confirm the security message by entering `yes`
 - Enter the default password or the password you set in RPi Imager
 
 _If you are using a Pi4/5 and are connected with an ethernet cable, you can look up your device's IP and connect like this:_ 
 
-`ssh <username>@<IP_of_your_pwn>` or `ssh <username>@pwnagotchi.lan`
+`ssh pi@<IP_of_your_pwn>` or `ssh pi@pwnagotchi.lan`
 
 It will show a security message which you can confirm by typing `yes`.
 
@@ -95,13 +95,13 @@ And then enter your password.
 
 ## Linux
 - Open a terminal session
-- type `ssh <username>@10.0.0.2`, `<username>` should be changed for either default username or the username you set in RPi Imager
+- type `ssh pi@10.0.0.2`
 - Confirm the security message by entering `yes`
 - Enter the default password or the password you set in RPi Imager
 
 _If you are using a Pi4/5 and are connected with an ethernet cable, you can look up your device's IP and connect like this:_ 
 
-`ssh <username>@<IP_of_your_pwn>` or `ssh <username>@pwnagotchi.lan`
+`ssh pi@<IP_of_your_pwn>` or `ssh pi@pwnagotchi.lan`
 
 It will show a security message which you can confirm by typing `yes`.
 
@@ -109,13 +109,13 @@ And then enter your password.
 
 ## MacOS
 - Open Terminal app
-- type `ssh <username>@10.0.0.2`, `<username>` should be changed for either default username or the username you set in RPi Imager
+- type `ssh pi@10.0.0.2`
 - Confirm the security message by entering `yes`
 - Enter the default password or the password you set in RPi Imager
 
 _If you are using a Pi4/5 and are connected with an ethernet cable, you can look up your device's IP and connect like this:_ 
 
-`ssh <username>@<IP_of_your_pwn>` or `ssh <username>@pwnagotchi.lan`
+`ssh pi@<IP_of_your_pwn>` or `ssh pi@pwnagotchi.lan`
 
 It will show a security message which you can confirm by typing `yes`.
 
