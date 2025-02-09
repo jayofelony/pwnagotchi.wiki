@@ -8,6 +8,13 @@ sudo pwnagotchi plugins update
 sudo pwnagotchi plugins install pwndroid
 ```
 
+The plugin has 3 configuration options:
+```toml
+main.plugins.pwndroid.enabled = false
+main.plugins.pwndroid.display = false # show coords on display
+main.plugins.pwndroid.display_altitude = false # show altitude on display
+```
+
 # BT-Tethering
 If you want to use your Pwnagotchi on the go, you can use a Bluetooth tethering connection. This way you can connect to the internet without needing a Wi-Fi connection.
 To do this enter the following commands while connected over SSH:
