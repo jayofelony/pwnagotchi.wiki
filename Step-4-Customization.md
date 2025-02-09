@@ -2,7 +2,7 @@
 You might want to customize your Pwnagotchi to make it more personal. You can do this by changing the theme, adding plugins, or even creating your own plugins.
 
 # PwnDroid
-This is an Android app that allows you to share your phone's GPS with 1 or more Pwnagotchi. To install the plugin run the following command:
+This is an [Android app](https://play.google.com/store/apps/details?id=com.pwnagotchi.pwndroid) that allows you to share your phone's GPS with 1 or more Pwnagotchi. To install the plugin run the following command:
 ```bash
 sudo pwnagotchi plugins update
 sudo pwnagotchi plugins install pwndroid
