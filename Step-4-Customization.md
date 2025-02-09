@@ -3,12 +3,20 @@ You might want to customize your Pwnagotchi to make it more personal. You can do
 
 # PwnDroid
 This is an [Android app](https://play.google.com/store/apps/details?id=com.pwnagotchi.pwndroid) that allows you to share your phone's GPS with 1 or more Pwnagotchi. To install the plugin run the following command:
+
+### Installing the plugin can be done by running:
 ```bash
 sudo pwnagotchi plugins update
 sudo pwnagotchi plugins install pwndroid
 ```
 
-The plugin has 3 configuration options:
+### Upgrading the plugin can be done by running:
+```bash
+sudo pwnagotchi plugins update
+sudo pwnagotchi plugins upgrade pwndroid
+```
+
+### Configuration
 ```toml
 main.plugins.pwndroid.enabled = false
 main.plugins.pwndroid.display = false # show coords on display
