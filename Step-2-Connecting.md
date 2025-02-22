@@ -108,7 +108,7 @@ Default credentials are: `pi/raspberry`
 - Open cmd.exe or a PowerShell session.
 - type `ssh pi@10.0.0.2`
 - Confirm the security message by entering `yes`
-- Enter the default password or the password you set in RPi Imager
+- Enter the default password `raspberry`
 
 _If you are using a Pi4/5 and are connected with an ethernet cable, you can look up your device's IP and connect like this:_ 
 
@@ -122,7 +122,7 @@ And then enter your password.
 - Open a terminal session
 - type `ssh pi@10.0.0.2`
 - Confirm the security message by entering `yes`
-- Enter the default password or the password you set in RPi Imager
+- Enter the default password `raspberry` 
 
 _If you are using a Pi4/5 and are connected with an ethernet cable, you can look up your device's IP and connect like this:_ 
 
@@ -136,7 +136,7 @@ And then enter your password.
 - Open Terminal app
 - type `ssh pi@10.0.0.2`
 - Confirm the security message by entering `yes`
-- Enter the default password or the password you set in RPi Imager
+- Enter the default password `raspberry`
 
 _If you are using a Pi4/5 and are connected with an ethernet cable, you can look up your device's IP and connect like this:_ 
 
