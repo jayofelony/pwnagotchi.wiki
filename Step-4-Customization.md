@@ -18,7 +18,7 @@ sudo pwnagotchi plugins upgrade pwndroid
 
 ### Configuration
 ```toml
-main.plugins.pwndroid.enabled = false
+main.plugins.pwndroid.enabled = true
 main.plugins.pwndroid.display = false # show coords on display
 main.plugins.pwndroid.display_altitude = false # show altitude on display
 ```
