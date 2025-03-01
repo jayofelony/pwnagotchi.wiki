@@ -104,6 +104,8 @@ I prefer SSH to connect as it will also stimulate me to learn how to use Linux c
 ## Connect to your Pwnagotchi with SSH
 Default credentials are: `pi/raspberry`
 
+ **DO NOT** run apt-get upgrade if you do you will need to reflash and start over
+
 ## Windows
 - Open cmd.exe or a PowerShell session.
 - type `ssh pi@10.0.0.2`
