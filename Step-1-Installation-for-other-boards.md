@@ -28,7 +28,7 @@
 - Install these dependencies:
 	- `sudo apt install -y git python3-pip python3-smbus libusb-1.0-0-dev build-essential dkms tcpdump unzip lsof python3-pil fonts-dejavu-core libnetfilter-queue-dev aircrack-ng python3-prctl`
 - **If your repository offers libpcap version 1.10.x, don't install that! Use older libpcap 1.9, or 1.11 if your distribution offers it.**
-	- `wget http://old.kali.org/kali/pool/main/libp/libpcap/libpcap0.8_1.9.1-4_arm64.deb
+	- `wget http://old.kali.org/kali/pool/main/libp/libpcap/libpcap0.8_1.9.1-4_arm64.deb`
 	- `sudo dpkg -i libpcap0.8_1.9.1-4_arm64.deb`
 - Install go
 	- `wget https://go.dev/dl/go1.20.2.linux-arm64.tar.gz`
