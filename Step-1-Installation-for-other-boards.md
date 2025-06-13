@@ -14,7 +14,7 @@
 	-  `sudo iw list | grep -A 10 'Supported interface modes'`
 	- You should see `* monitor` in supported interface modes
 - OS: Debian 12
-## Step 1: Install dependencies
+### Step 1: Install dependencies
 - Update your system
 	- `sudo apt update && sudo apt upgrade -y`
 - **If using comfast adapter, or any other dual state adapter**
