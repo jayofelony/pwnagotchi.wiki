@@ -137,7 +137,7 @@ stop_monitor_interface() {
 }
 ```
 
-### 3. Installing pwnagotchi
+### Step 3. Installing pwnagotchi
 - Install pwnagotchi
 	- `git clone https://github.com/jayofelony/pwnagotchi`
 	- `cd pwnagotchi`
@@ -196,7 +196,7 @@ EOF
 	- Edit the config using `sudo nano /etc/pwnagotchi/config.toml` and replace wlan0mon in `iface = "wlan0mon"` with your mon interface
 - **If you have a non broadcom driver, for example mediatek/realtek, you need to disable fix_services plugin, otherwise your system will crash and reboot when pwnagotchi starts**
 	- `sudo pwnagotchi plugins disable fix_services`
-### 4. Post install fixes
+### Step 4. Post install fixes
 - Create bettercap services
 	-  Replace wlan1mon with your mon interface
 ```bash
@@ -255,7 +255,7 @@ sudo chmod +x /usr/bin/pwnlib
 sudo chmod +x /etc/systemd/system/pwnagotchi.service
 sudo chmod +x /etc/systemd/system/pwngrid-peer.service
 ```
-### 5. Bring pwnagotchi to life!
+### Step 5. Bring pwnagotchi to life!
 - `sudo systemctl enable --now bettercap pwngrid-peer pwnagotchi`
 - Some tips:
 	- If using external wifi adapter, use your built in wifi adapter as hidden hotspot, so you can connect to it and view the stats
