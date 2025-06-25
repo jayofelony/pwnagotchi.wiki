@@ -21,4 +21,4 @@ Step 1 Installing
 # Sponsor
 If you like this project please consider [sponsoring](https://github.com/sponsors/jayofelony).
 
-**_Next up: [Installation](https://github.com/jayofelony/pwnagotchi/wiki/Step-1-Installation)_**
+**_Next up: Installation on [Raspberry Pi](https://github.com/jayofelony/pwnagotchi/wiki/Step-1-Installation-for-raspberry-pi)_ or [Other Boards](https://github.com/jayofelony/pwnagotchi/wiki/Step-1-Installation-for-other-boards)**
