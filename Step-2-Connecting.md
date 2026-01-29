@@ -12,8 +12,6 @@ Alternatively if you use a Pi4/5 you can connect it with an ethernet cable to yo
 ### RNDIS driver
 Download and install the following [driver](rpi-usb-gadget-driver-setup.exe).
 
-You can now ssh into your Pwnagotchi using CMD with the command `ssh pi@<hostname>.local` (replace `<hostname>` with the name of your Pwnagotchi)
-
 ## Linux
 
 It should just work now with the latest RPi-USB-gadget firmware.
@@ -77,13 +75,13 @@ Default credentials are: `pi/raspberry`
 
 ## Windows
 - Open cmd.exe or a PowerShell session.
-- type `ssh pi@10.0.0.2`
+- type `ssh pi@<hostname.local>`*
 - Confirm the security message by entering `yes`
 - Enter the default password `raspberry`
 
 _If you are using a Pi4/5 and are connected with an ethernet cable, you can look up your device's IP and connect like this:_ 
 
-`ssh pi@<IP_of_your_pwn>` or `ssh pi@pwnagotchi.lan`
+`ssh pi@<IP_of_your_pwn>` or `ssh pi@<hostname>.lan`*
 
 It will show a security message which you can confirm by typing `yes`.
 
@@ -91,13 +89,13 @@ And then enter your password.
 
 ## Linux
 - Open a terminal session
-- type `ssh pi@10.0.0.2`
+- type `ssh pi@<hostname>.local>`*
 - Confirm the security message by entering `yes`
 - Enter the default password `raspberry` 
 
 _If you are using a Pi4/5 and are connected with an ethernet cable, you can look up your device's IP and connect like this:_ 
 
-`ssh pi@<IP_of_your_pwn>` or `ssh pi@pwnagotchi.lan`
+`ssh pi@<IP_of_your_pwn>` or `ssh pi@<hostname>.lan`*
 
 It will show a security message which you can confirm by typing `yes`.
 
@@ -105,13 +103,13 @@ And then enter your password.
 
 ## MacOS
 - Open Terminal app
-- type `ssh pi@10.0.0.2`
+- type `ssh pi@<hostname>.local`*
 - Confirm the security message by entering `yes`
 - Enter the default password `raspberry`
 
 _If you are using a Pi4/5 and are connected with an ethernet cable, you can look up your device's IP and connect like this:_ 
 
-`ssh pi@<IP_of_your_pwn>` or `ssh pi@pwnagotchi.lan`
+`ssh pi@<IP_of_your_pwn>` or `ssh pi@<hostname>.lan`*
 
 It will show a security message which you can confirm by typing `yes`.
 
