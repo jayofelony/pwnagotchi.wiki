@@ -14,24 +14,13 @@ Download and install the following [driver](rpi-usb-gadget-driver-setup.exe).
 
 ## Linux
 
-It should just work now with the latest RPi-USB-gadget firmware.
+![ubuntu_settings.png](ubuntu_settings.png)
 
-The following is probably redundant, this is just in case.
+Inside your Linux settings, find a similar network settings and click the cog next the USB Ethernet.
 
-![connecting-1.png](connecting-1.png)
-- Open a terminal session
-- type `ifconfig` and write down the device name of your wireless/ethernet adapter. The Pwnagotchi usually gets a name that starts with `en` or `usb0`.
-- `wget https://raw.githubusercontent.com/jayofelony/pwnagotchi/master/scripts/linux_connection_share.sh`
-- `sudo chmod +x linux_connection_share.sh` (this will make it executable)
-- Edit the script as shown in the image above:
-- `USB_IFACE` will be the USB device name (notice the starting `-`.)
-- `UPSTREAM_IFACE` will be your internet adapter name (notice the starting `-`)
-- Leave the rest as is
-- Run the script: `sudo ./linux_connection_share.sh`
+![ubuntu_settings2.png](ubuntu_settings2.png)
 
-You should know that the connection might fail/disconnect a couple of times before it actually sticks. If it does fail repeat the last step. The device name will remain the same.
-
-Every time you (re)connect your USB cable to the computer it will get a new device name.
+In the IPv4 settings change to`Share to other computers` from `Automatic (DHCP). After this action you should be able to go to the next section.
 
 ## MacOS
 ### Assigning interface IP and Internet sharing
