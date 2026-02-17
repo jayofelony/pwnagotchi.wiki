@@ -10,6 +10,8 @@ Alternatively if you use a Pi4/5 you can connect it with an ethernet cable to yo
 
 ## Windows
 ### RNDIS driver
+If you have the old RNDIS driver still installed remove this first and reboot your PC for good measure.
+
 Download and install the following [driver](rpi-usb-gadget-driver-setup.exe).
 
 ## Linux
