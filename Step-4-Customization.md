@@ -29,7 +29,7 @@ If you want to use your Pwnagotchi on the go, you can use a Bluetooth tethering 
 For a detailed description of all the options, click [here](https://github.com/wsvdmeer/pwnagotchi-plugins/tree/main/bt-tether-helper)
 
 ```toml
-[main.plugins.bt-tether-helper]
+[main.plugins.bt-tether]
 enabled = true  # Enable the plugin
 
 # Display Settings
