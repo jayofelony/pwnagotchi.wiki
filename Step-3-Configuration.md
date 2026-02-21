@@ -3,6 +3,9 @@ Pwnagotchi works on a default configuration, which you can customize to your lik
 As mentioned you can customize your Pwnagotchi with a custom config file. 
 You can do this easily when you have an [SSH connection](https://github.com/jayofelony/pwnagotchi/wiki/Step-2-Connecting) made.
 
+## Automated creation of your configuration file
+If you're new and not yet as adventurous as some there is a heplful [tool](https://pwnstore.org/pwnconfig.html) to start creating your first configuration.
+
 ## Manual editing
 Your custom configuration file can also be edited manually:
 - `sudo nano /etc/pwnagotchi/config.toml`
