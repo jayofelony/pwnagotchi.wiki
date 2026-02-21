@@ -26,6 +26,9 @@ main.plugins.pwndroid.display_altitude = false # show altitude on display
 # BT-Tethering
 If you want to use your Pwnagotchi on the go, you can use a Bluetooth tethering connection. This way you can connect to the internet without needing a Wi-Fi connection.
 
+For a detailed description of all the options, click [here](https://github.com/wsvdmeer/pwnagotchi-plugins/tree/main/bt-tether-helper)
+
+```toml
 [main.plugins.bt-tether-helper]
 enabled = true  # Enable the plugin
 
@@ -43,9 +46,7 @@ reconnect_failure_cooldown = 300  # Cooldown after max failures in seconds (defa
 
 # Discord Notifications (Optional)
 discord_webhook_url = "https://discord.com/api/webhooks/YOUR_WEBHOOK_URL"  # Send IP notifications to Discord (optional)
-
-
-
+```
 
 # PiSugarX
 Be sure to read their [documentation](https://github.com/PiSugar/PiSugar/wiki) before you start, so you know the basics about PiSugar.
