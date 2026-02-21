@@ -25,24 +25,26 @@ main.plugins.pwndroid.display_altitude = false # show altitude on display
 
 # BT-Tethering
 If you want to use your Pwnagotchi on the go, you can use a Bluetooth tethering connection. This way you can connect to the internet without needing a Wi-Fi connection.
-To do this enter the following commands while connected over SSH:
-```
-sudo bluetoothctl
-scan on
-# Wait for your phone to show up
-pair <Your phone's MAC address>
-trust <Your phone's MAC address>
-```
-Now you can enter the details into the configuration file `config.toml` under the `main.plugins.bt-tether` section. And enable the plugin by setting `enabled = true`.
-Either reboot the Pwnagotchi or restart the service using `pwnkill`.
 
-```toml
-main.plugins.bt-tether.enabled = true
-main.plugins.bt-tether.phone-name = "" # Your phone's name
-main.plugins.bt-tether.phone = "" # android or ios
-main.plugins.bt-tether.mac = "" # your phone's MAC address
-main.plugins.bt-tether.ip = "" # 192.168.44.2-254 for android, 172.20.10.2-254 for ios
-```
+[main.plugins.bt-tether-helper]
+enabled = true  # Enable the plugin
+
+# Display Settings
+show_on_screen = true  # Master switch: enable/disable all on-screen display (default: true)
+show_mini_status = true  # Show compact mini status indicator (single letter) (default: true)
+mini_status_position = null  # Position [x, y] for mini status (null = auto top-right)
+show_detailed_status = true  # Show detailed status line with IP (default: true)
+detailed_status_position = [0, 82]  # Position for detailed status (default: [0, 82])
+
+# Auto-Reconnect Settings
+auto_reconnect = true  # Automatically reconnect when connection drops (default: true)
+reconnect_interval = 60  # Check connection every N seconds (default: 60)
+reconnect_failure_cooldown = 300  # Cooldown after max failures in seconds (default: 300 = 5 minutes)
+
+# Discord Notifications (Optional)
+discord_webhook_url = "https://discord.com/api/webhooks/YOUR_WEBHOOK_URL"  # Send IP notifications to Discord (optional)
+
+
 
 
 # PiSugarX
