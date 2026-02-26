@@ -36,7 +36,7 @@ enabled = true  # Enable the plugin
 # Display Settings
 show_on_screen = true  # Master switch: enable/disable all on-screen display (default: true)
 show_mini_status = true  # Show compact mini status indicator (single letter) (default: true)
-mini_status_position = null  # Position [x, y] for mini status (null = auto top-right)
+mini_status_position = [110, 0]  # Position [x, y] for mini status (default: [110, 0])
 show_detailed_status = true  # Show detailed status line with IP (default: true)
 detailed_status_position = [0, 82]  # Position for detailed status (default: [0, 82])
 
@@ -44,9 +44,6 @@ detailed_status_position = [0, 82]  # Position for detailed status (default: [0,
 auto_reconnect = true  # Automatically reconnect when connection drops (default: true)
 reconnect_interval = 60  # Check connection every N seconds (default: 60)
 reconnect_failure_cooldown = 300  # Cooldown after max failures in seconds (default: 300 = 5 minutes)
-
-# Discord Notifications (Optional)
-discord_webhook_url = "https://discord.com/api/webhooks/YOUR_WEBHOOK_URL"  # Send IP notifications to Discord (optional)
 ```
 
 # PiSugarX
