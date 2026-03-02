@@ -83,6 +83,6 @@ It will show a security message which you can confirm by typing `yes`.
 
 And then enter your password.
 
-*: Replace `<hostname>` with the name you gave to your Pwnagotchi
+*: Replace `<hostname>` with the name you gave to your Pwnagotchi (default is pwnagotchi)
 
 **_Previous: [Installation](https://github.com/jayofelony/pwnagotchi/wiki/Step-1-Installation) Next up: [Configuring your Pwnagotchi](https://github.com/jayofelony/pwnagotchi/wiki/Step-3-Configuration)_**
