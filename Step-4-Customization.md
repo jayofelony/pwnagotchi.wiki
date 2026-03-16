@@ -22,6 +22,7 @@ sudo pwnagotchi plugins upgrade pwndroid
 enabled = true
 display = false # show coords on display
 display_altitude = false # show altitude on display
+gateway = "" # defaults to 192.168.44.1
 ```
 
 # BT-Tethering
