@@ -16,13 +16,7 @@ Download and install the following [driver](rpi-usb-gadget-driver-setup.exe).
 
 ## Linux
 
-![ubuntu_settings.png](ubuntu_settings.png)
-
-Inside your Linux settings, find a similar network settings and click the cog next the USB Ethernet.
-
-![ubuntu_settings2.png](ubuntu_settings2.png)
-
-In the IPv4 settings change to`Share to other computers` from `Automatic (DHCP). After this action you should be able to go to the next section.
+Install the following packages: `avahi-daemon avahi-discover` on your host pc. After you can SSH in using `ssh pi@10.12.194.1`. You can double check network settings what range it is in. Your Pwnagotchi will have the same ip but ending in .1.
 
 ## MacOS
 ### Assigning interface IP and Internet sharing
