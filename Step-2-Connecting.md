@@ -15,8 +15,9 @@ If you have the old RNDIS driver still installed remove this first and reboot yo
 Download and install the following [driver](rpi-usb-gadget-driver-setup.exe).
 
 ## Linux
+On your Raspberry Pi install the following [package](rpi-usb-gadget_1.0.6_arm64.deb) using `dpkg -i rpi-user-gadget_1.0.6_arm64.deb` and reboot. When booting has completed it will automatically connect after about 10 seconds. 
 
-Install the following packages: `avahi-daemon avahi-discover` on your host pc. After you can SSH in using `ssh pi@10.12.194.1`. You can double check network settings what range it is in. Your Pwnagotchi will have the same ip but ending in .1.
+**Note that this is a 64bit package *only*.**
 
 ## MacOS
 ### Assigning interface IP and Internet sharing
